@@ -4,6 +4,38 @@ It's a lot like what you'd expect from other Java testing frameworks. At least t
 
 [FINISH WRITING]
 
+I like to start with a very minimal stub for the class to be tested.
+
+```
+package org.example.exercises.arithmetic;
+
+public class Percentage {
+    
+    private final int number;
+    
+    public Percentage(int n) {
+        this.number = n;
+    }
+
+}
+```
+
+The skeleton for the test class
+
+```
+package org.example.exercises.arithmetic;
+
+import testframe.api.Test;
+
+public class PercentageTest {
+
+}
+```
+
+This is sufficient to get started writing tests.
+
+[FINISH WRITING]
+
 ## Running a test class
 
 [FINISH WRITING]
