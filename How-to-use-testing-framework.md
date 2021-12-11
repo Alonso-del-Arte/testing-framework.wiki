@@ -32,7 +32,28 @@ public class PercentageTest {
 }
 ```
 
-This is sufficient to get started writing tests.
+This is sufficient to get started writing tests. For example,
+
+```
+package org.example.exercises.arithmetic;
+
+import testframe.api.Test;
+
+public class PercentageTest {
+
+    @Test
+    public void testToString() {
+        int n = (int) Math.round(Math.random() * 100);
+        Percentage percentage = new Percentage(n);
+        String expected = n + ".0%";
+        String actual = percentage.toString();
+        assert expected.equals(actual);
+    }
+    
+}
+```
+
+If you run this, as explained in the next section, the output won't be very informative.
 
 [FINISH WRITING]
 
